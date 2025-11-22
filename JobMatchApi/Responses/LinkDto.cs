@@ -1,0 +1,11 @@
+namespace JobMatchApi.Responses;
+
+/// <summary>
+/// Representa um link HATEOAS básico.
+/// </summary>
+public class LinkDto
+{
+    public string Href { get; set; } = string.Empty;
+    public string Rel { get; set; } = string.Empty;
+    public string Method { get; set; } = string.Empty;
+}
