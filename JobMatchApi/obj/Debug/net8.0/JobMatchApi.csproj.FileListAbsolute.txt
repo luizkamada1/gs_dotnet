@@ -113,3 +113,4 @@
 /Users/luizkamada/Downloads/JobMatchApiSimple/JobMatchApi/obj/Debug/net8.0/JobMatchApi.genruntimeconfig.cache
 /Users/luizkamada/Downloads/JobMatchApiSimple/JobMatchApi/obj/Debug/net8.0/ref/JobMatchApi.dll
 /Users/luizkamada/Downloads/JobMatchApiSimple/JobMatchApi/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
+/Users/luizkamada/Downloads/JobMatchApiSimple/JobMatchApi/obj/Debug/net8.0/JobMatchApi.sourcelink.json

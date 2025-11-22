@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JobMatchApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2a1a4daeec2a94d0618c69ccd2b1d65489873dae")]
 [assembly: System.Reflection.AssemblyProductAttribute("JobMatchApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JobMatchApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
